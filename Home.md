@@ -25,7 +25,7 @@ $ python -m can.logger -b 1000000 -c 0 -i systec -f C:\User\Desktop\Log_Name.txt
 
 Установку можно разделить на две части контроля. Узлы управления вакуумной системой:
 * Блок управления `blockUpr.py` ([Подробнее](https://github.com/Oerdna/VN3000/wiki/%D0%91%D0%BB%D0%BE%D0%BA-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F))
-* Блок распределительный `blockRasp.py`([Подробнее ](https://github.com/Oerdna/VN3000/wiki/%D0%91%D0%BB%D0%BE%D0%BA-%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9))
+* Блок распределительный `blockRasp.py` ([Подробнее ](https://github.com/Oerdna/VN3000/wiki/%D0%91%D0%BB%D0%BE%D0%BA-%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9))
 
 А также узлы контроля технологических процессов:
 * Блок DC `blockDC.py`
