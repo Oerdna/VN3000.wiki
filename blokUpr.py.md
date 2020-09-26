@@ -4,26 +4,26 @@
 
 **Переключить клапан**
 ```Python
-def set_valve(VE: str, state: bool)
+set_valve(VE: str, state: bool)
 ```
 - str: `“VE1”`, `“VE2”`, `“VE3”`.
 - state: `True` - Вкл, `False` - Выкл.
 
 **Включить/выключить звук**
 ```Python
-def set_sound(state: bool):
+set_sound(state: bool)
 ```
 - state: `True` - Вкл, `False` - Выкл.
 
 **Включить/выключить ПМИ-51**
 ```Python
-def set_sensor_PG(state: bool):
+set_sensor_PG(state: bool)
 ```
 - state: `True` - Вкл, `False` - Выкл.
 
 **Включить/выключить натекание газа**
 ```Python
-def set_gas_inlet(name: str, state: bool, value: int = 0):
+set_gas_inlet(name: str, state: bool, value: int = 0)
 ```
 - name: `"ZQ1"`, `"ZQ2"`.
 - state: `True` - Вкл, `False` - Выкл.
@@ -31,10 +31,10 @@ def set_gas_inlet(name: str, state: bool, value: int = 0):
 
 **Запросить текущее состояние установки**
 ```Python
-def get_states():
+get_states()
 ```
 
 **Запросить измерения**
 ```Python
-def get_measurements():
+get_measurements()
 ```
